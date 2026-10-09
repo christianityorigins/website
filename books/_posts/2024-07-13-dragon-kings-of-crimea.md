@@ -317,7 +317,19 @@ The Asii were the zero-point of history. They are the foundation of human civili
 
 ## Chapter 3: The Aryan Global Lexicon (Proving their Reach)
 
-The three core roots that form the linguistic foundation of the Dragon King hegemony that appear in every civilization, every royal title, and every religious figure across Eurasia are:
+The Asii spoke a language that was the ancestor of:
+
+- **Scythian** (Western Iranian)
+- **Sarmatian** (Western Iranian)
+- **Alanic** (Western Iranian → modern Ossetian)
+- **Saka** (Eastern Iranian — the language of the Tarim mummies)
+- **Bactrian** (Eastern Iranian — the language of the Kushans)
+- **Khwarezmian** (Eastern Iranian)
+- **Sogdian** (Eastern Iranian — the Silk Road lingua franca)
+
+All of these are Iranian languages — but "Iranian" is a modern academic term. The ancient self-designation was Arya (noble) or Asa (lord). The "Iranian" languages are the Asii administrative language family — the lingua franca of the Dragon Empire.
+
+Three core roots that form the linguistic foundation of the Dragon King hegemony that appear in every civilization, every royal title, and every religious figure across Eurasia are:
 
 **AS/AR (AS/AŽI/AZ): Lord/God/Serpent** (often conflated). Asii, Aššuwa, Assyria, Aesir, Asura, Ahura, Asar, Aesar, Esus, Iesous, Izates, Isa.
 
@@ -339,7 +351,7 @@ The Chinese knew the Saka as Sai. The phonetic correspondence between Saka and S
 
 **The Dragon Cult**
 
-The serpent (Azhi in Avestan) was the Asii symbol of wisdom, metallurgy, and royal power. All ancient Eurasian religions derive from the serpent-dragon cult. See: Papaios and the Snake-Legged Goddess (Scythian) = Nehebkau, Uraeus, and Apep/Apophis (Egypt) = Ningishzida (Sumerian) = Tiamat and Mušḫuššu who was associated with Marduk (Babylonian) = Aži Dahāka (Zoroastrianism) later syncretized with Mithra = Ophion, Agathodaemon, Typhon, and Delphi's Pythoness priestess (Greek) = Nāgendra and Nāga (Vedic), in Mesopotamia, the Dragon (ušumgal) was the symbol of the king's power, Nehushtan/serpent staff of Moses, the Dacian and Roman Draco standards, the serpent-worshipping Essenes and Gnostics, Sebazi (Phrygian/Bulgarian), Jörmungandr (Norse), Ouroboros serpent in Freemasonry, etc. The Knights Templar knew the truth. The Templars worshipped Baphomet—a Sarmatian dragon deity (Aži Dahāka).
+The serpent (Azhi in Avestan) was the Asii symbol of wisdom, metallurgy, and royal power. All ancient Eurasian religions derive from the serpent-dragon cult. See: Papaios and the Snake-Legged Goddess (Scythian) = Nehebkau, Uraeus, and Apep/Apophis (Egypt) = Ningishzida (Sumerian) = Tiamat and Mušḫuššu who was associated with Marduk (Babylonian) = Aži Dahāka (Zoroastrianism) later syncretized with Mithra = Ophion, Agathodaemon (Egypt), Typhon, and Delphi's Pythoness priestess (Greek) = Nāgendra and Nāga (Vedic), in Mesopotamia, the Dragon (ušumgal) was the symbol of the king's power, Nehushtan/serpent staff of Moses, the Dacian and Roman Draco standards, the serpent-worshipping Essenes and Gnostics, Sebazi (Phrygian/Bulgarian), Jörmungandr (Norse), Ouroboros serpent in Freemasonry, etc. The Knights Templar knew the truth. The Templars worshipped Baphomet—a Sarmatian dragon deity (Aži Dahāka).
 
 The name "Scythian" itself decodes as "Scyth" = "Sak" = "Saka" which is related to the word for "serpent" in many Indo-European languages. The Scythians were known as the "Saka" to the Persians, and this term is linked to the Sanskrit "Sarp" (serpent). Thus, the Scythians were the "Serpent People". Sauromatians = "Saur" = "Snake/Dragon" + "Matae" = "Men/Warriors" - where the Sumerian "sar" (king) comes from. The Scythicon (snake-venom poison/antidote) was the Asii medical technology, later known as Mithridatium—the potion that conferred ritual invincibility.
 
@@ -538,7 +550,16 @@ The religious book of Scandinavia, Prose Edda, written by Snorri Sturluson, ment
 
 **c. 500 BCE: The Bosporan Kingdom**
 
-The Bosporan Kingdom was the administrative core of the Dragon Kings. The Asian side of the Cimmerian Bosporus, the Taman Peninsula, is a region known in antiquity as Sindica and was the homeland of the Sindi people. Strabo (Geography, 11.2.11) explicitly lists the Sindi as the dominant tribe among the Maeotae, a confederation of peoples living around the Sea of Azov. The Maeotae included the Sindi, Dandarii, Toreatae, Agri, Arrechi, Tarpetes, Obidiaceni, Sittaceni, Dosci, and Aspurgiani.  
+The Bosporan Kingdom was the administrative core of the Dragon Kings. The Crimean Peninsula is the keystone. It sits at the intersection of:
+
+-The Black Sea (maritime trade to the Mediterranean)
+-The Sea of Azov (river trade to the steppe interior)
+-The Caucasus (overland trade to Persia and India)
+-The Danube Delta (river trade to Central Europe)
+
+Kerch (Panticapaeum) was the world capital — the Rome before Rome, the Constantinople before Constantinople. Whoever held Kerch held the key to every civilization from the Atlantic to the Pacific.
+
+The Asian side of the Cimmerian Bosporus, the Taman Peninsula, is a region known in antiquity as Sindica and was the homeland of the Sindi people. Strabo (Geography, 11.2.11) explicitly lists the Sindi as the dominant tribe among the Maeotae, a confederation of peoples living around the Sea of Azov. The Maeotae included the Sindi, Dandarii, Toreatae, Agri, Arrechi, Tarpetes, Obidiaceni, Sittaceni, Dosci, and Aspurgiani.  
 
 A 4th-century BC inscription from the Bosporan Kingdom explicitly lists the Bosporan ruler as "archon of the Bosporus, Theodosia, all Sindike, Toretai, Dandarioi, Psessoi" (https://brill.com/view/journals/acss/12/1-2/article-p1_1.xml#1). This is not a list of conquered peoples—it is a formal administrative title listing the satrapies under the Dragon King's authority.
 
@@ -1412,6 +1433,8 @@ Every cult spun from the Alexandrian School and Serapis contains the same four c
 4 Moral-Political Code: Doctrines emphasizing submission, loyalty, and divine judgment—psychological pacification software.
 
 The template is unmistakable: born in a cave (Jesus was born in a cave. Dionysus was born in a cave. Zeus was born in a cave. Sabazius (Serapis) was born in a cave), virgin birth (Dionysus from Zeus's thigh, Buddha from Maya's side, Horus from Isis), divine sacrifice and resurrection (Osiris dismembered and revived, Attis castrated and reborn, Mithras slain and ascending), and twelve disciples or companions (Mithras with twelve zodiac aides, Dionysus with twelve Maenads, Jesus with twelve Apostles). Each motif is a modular piece of the Serapic template, swapped into regional cults to precondition populations for the final merger under Christianity.
+
+There wren't as many ancient gods as it seems; the same god sometimes recurred under different names in pantheons, and this was known in the mysteries.
 
 Previous to Serapis the first universal religion that the Alexandrian School tried to push was the "Ptolemaic Cult of Alexander the Great". They probably realized quickly that a religion about "The Divine Alexander" dies with Alexander so they switched to his deified form ("Sarapis") instead. This way that name became a placeholder that kings inherited. This role could switch between generations, and this is why they didn't directly deify themselves. The population knew the god-king was the earthly agent of whatever deity they worshiped.
 
