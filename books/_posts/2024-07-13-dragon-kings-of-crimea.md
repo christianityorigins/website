@@ -587,7 +587,7 @@ Seleukos (or Seleucus) was an early co-ruler of the Bosporan Kingdom from 433 to
 
 So the title Seleukos (or Seleucus) predates Seleucus I Nikator by 100 years. 
 
-Also, the coins from Thrace, Apollonia Pontika (https://wildwinds.com/coins/greece/thrace/apollonia_pontika/i.html) display the anchor which was the family emblem of the Seleucus family. The Seleucid house a later Macedonian branch of a Thracian-Bosporan line.
+Also, coins from Thrace, Apollonia Pontika (https://wildwinds.com/coins/greece/thrace/apollonia_pontika/i.html) display the anchor which was the emblem of the Seleucus family. The Macedonian Seleucid house is a later branch of this Thracian-Bosporan line.
 
 **Scythian Dragon King Lineage**
 
