@@ -587,6 +587,8 @@ Seleukos (or Seleucus) was an early co-ruler of the Bosporan Kingdom from 433 to
 
 So the title Seleukos (or Seleucus) predates Seleucus I Nikator, who was the Greek Macedonian successor of Alexander the Great who founded the eponymous Seleucid Empire and the Seleucid dynasty, by 100 years. 
 
+The Spartocid house is also called Leukonidai after Leukon I, the greatest ruler of the dynasty. Leukon = “White/Shining”; the exact same as Seleukos.
+
 Also, coins from Thrace, Apollonia Pontika (https://wildwinds.com/coins/greece/thrace/apollonia_pontika/i.html) display the anchor which was the emblem of the Seleucus family. The Macedonian Seleucid house is a later branch of this Thracian-Bosporan line.
 
 **Scythian Dragon King Lineage**
