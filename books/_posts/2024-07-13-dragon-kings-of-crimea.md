@@ -585,7 +585,7 @@ Psessoi: Ps- is a Greek rendering of the Scythian Pas- (Lord/King). -essoi is a 
 
 Seleukos (or Seleucus) was an early co-ruler of the Bosporan Kingdom from 433 to 393 BC, alongside his brother Satyrus I (https://en.wikipedia.org/wiki/Spartocus_I). He was a son of Spartocus I, the Thracian mercenary commander who seized power in 438 BC and founded the Spartocid dynasty.
 
-So the title Seleukos (or Seleucus) predates Seleucus I Nikator by 100 years. 
+So the title Seleukos (or Seleucus) predates Seleucus I Nikator, who was the Greek Macedonian successor of Alexander the Great who founded the eponymous Seleucid Empire and the Seleucid dynasty, by 100 years. 
 
 Also, coins from Thrace, Apollonia Pontika (https://wildwinds.com/coins/greece/thrace/apollonia_pontika/i.html) display the anchor which was the emblem of the Seleucus family. The Macedonian Seleucid house is a later branch of this Thracian-Bosporan line.
 
@@ -694,6 +694,8 @@ Amyntas III (Macedonia) was also Nectanebo II (Egypt), Evagoras I (Cyprus), Oron
 **Grandson:** "Dara" (Darius III) aka Seleucus I Nicator who inherited the vital Eastern territories (Asia). His "father" is listed as Antiochus (of Macedon) and presumed to have been a commoner. The name Antiochus curiously has no definition in Greek, however, when viewed as a hybrid Greek-Persian name the meaning is obvious. Antiochus should be parsed as Anti-Ochus, "Like/After Ochus", that is, continuing the line of Persian Great King Ochus (Amyntas III of Macedonia aka Artaxerxes II Mnemon of Persia). Darius III took on the name Ochus and also had a son by Queen Statiera named Ochus. The name Seleucus (Greek Seleukos), like that of his father Antiochus, has no certain meaning in Greek, however, compare Greek leukos meaning "shining" or "bright white", and the kingly Roman name of Lucius, which is the same meaning as Roxolani, or shining Alans. 
 
 Seleucus I married Apama who was of the Spitama clan which was the same clan-name as Zarathustra. In Avestan Spitama means "brilliant" or "white". The Spitama family is therefore the "Shining/White" clan—the same semantic field as Seleukos ("Shining") and Spitama/Apama (the "White/Shining" register that Seleucus married into).
+
+A number of Seleucid and Ptolemaic kings adopted the epithet Epiphanes, “Illustrious”, or “The Shining One”, which was also an epithet of Mithra. In the Book of Genesis, immortal Abraham is called Shemeber, translated as “The Illustrious One”. 
 
 Seleukos Nikator = "Shining Victor" and "Sol Invictus" is the later Latin register of the same sovereignty-function (“Invictus” and “Nikator” are exact semantic equivalents. Nikator = “conqueror/victor”; Invictus = “unconquered/undefeated”).
 
